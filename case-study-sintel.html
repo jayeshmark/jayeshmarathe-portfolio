@@ -190,6 +190,23 @@
     .case-nav a:hover h3 { color: var(--accent); }
     .role-line { font-size: 12px; color: var(--muted); margin: 0 0 8px; }
     @media (max-width: 680px) { .case-nav { grid-template-columns: 1fr; } }
+    .win-card { background: #ffffff; border: 1px solid var(--line); border-radius: 3px; padding: 28px; }
+    .win-cols { display: grid; grid-template-columns: 280px 1fr 300px; gap: 32px; }
+    .win-label { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 650; margin-bottom: 8px; }
+    .win-left h2 { margin: 0 0 8px; font-size: 24px; font-weight: 560; letter-spacing: -.04em; }
+    .win-industry { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .win-mid p { margin: 0 0 14px; font-size: 15px; line-height: 1.7; color: #414740; }
+    .win-mid p:last-child { margin-bottom: 0; }
+    .win-num { font-size: 44px; font-weight: 600; color: var(--accent); letter-spacing: -.04em; line-height: 1; }
+    .win-num small { font-size: 18px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .win-num-label { margin: 8px 0 12px; font-size: 13px; color: var(--muted); }
+    .win-right p:last-child { margin: 0; font-size: 14px; line-height: 1.7; color: #414740; }
+    .win-setup { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 20px; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    @media (max-width: 680px) {
+      .win-cols { grid-template-columns: 1fr; gap: 20px; }
+      .win-card { padding: 20px; }
+      .win-num { font-size: 36px; }
+    }
 </style>
 </head>
 <body>
@@ -213,21 +230,57 @@
         <div class="eyebrow">Case study &middot; Outbound and ICP testing &middot; September 2025 to June 2026</div>
         <h1 class="detail-title" id="case-title">Seven buyer types tested before the outreach scaled.</h1>
         <p class="intro">Sintel Inc. is a US sheet-metal and data-center enclosure manufacturer. From India, I spent about eight months finding out who actually buys from a company like that, and building the outreach that reached them.</p>
-        <p class="lede" style="margin-top:16px">The work was research first, volume second. Test the buyer, then scale the message.</p>
+        <p class="lede" style="margin-top:16px">Research first, volume second. Test the buyer, then scale the message.</p>
+      </section>
+
+      <section aria-label="Sintel win">
+        <article class="win-card">
+          <div class="win-cols">
+            <div class="win-left">
+              <div class="win-label">Win 01</div>
+              <h2>Sintel</h2>
+              <p class="win-industry">Sheet metal and data-center racks</p>
+            </div>
+            <div class="win-mid">
+              <div class="win-label">What I did</div>
+              <p>US market and ICP research, target-account lists, LinkedIn and email outreach on the owner&rsquo;s profile, plus brand content.</p>
+              <div class="win-label">Target audience</div>
+              <p>Seven buyer types tested, from data-center builders to procurement teams.</p>
+            </div>
+            <div class="win-right">
+              <div class="win-num">2 <small>/ week</small></div>
+              <p class="win-num-label">qualified meetings</p>
+              <p>About 2 qualified meetings a week, including with Jabil, Vertiv, and Delta Electronics. One lead I sourced from Jabil grew into a contract large enough for Sintel to open a second factory.</p>
+            </div>
+          </div>
+          <div class="win-setup">Setup &mdash; LinkedIn 800 requests a month &middot; 20% acceptance &middot; Email 300 a day</div>
+        </article>
+      </section>
+
+      <section>
+        <div class="proof">
+          <div class="proof-item"><strong>8 months</strong><span>Remote from India, Sep 2025 to Jun 2026</span></div>
+          <div class="proof-item"><strong>7 buyer types</strong><span>Tested before the outreach scaled</span></div>
+          <div class="proof-item"><strong>800 / month</strong><span>LinkedIn requests, 20% acceptance</span></div>
+          <div class="proof-item"><strong>300 / day</strong><span>Emails</span></div>
+          <div class="proof-item"><strong>2 / week</strong><span>Qualified meetings</span></div>
+          <div class="proof-item"><strong>Jabil, Vertiv, Delta</strong><span>Meetings won</span></div>
+        </div>
       </section>
 
       <section class="content-block">
-        <h2 class="sub-h2" style="margin-top:0">The company</h2>
-        <p>Sintel makes sheet-metal enclosures for data centers: racks, server cabinets, electrical and telecom enclosures. It is a contract manufacturer, an OEM, building to other companies&rsquo; specs.</p>
-        <h2 class="sub-h2">What I did</h2>
-        <p>I worked remotely from India for about eight months, from September 2025 to June 2026. The work was US market and ICP research and testing, target-account lists, and LinkedIn and email outreach using the owner&rsquo;s LinkedIn profile, plus brand content support.</p>
-        <p>Before scaling any one motion, I tested seven buyer types to see which ones would actually take a meeting: data-center manufacturers and infrastructure, data-center construction and general contractors, data-center design, procurement teams, especially project and data-center procurement, electronics manufacturers, companies outside the US trying to enter the US market, and RV manufacturers.</p>
-        <p>Once the buyers were clear, the outreach ran at volume: 800 manual LinkedIn connection requests a month at a 20% acceptance rate, and 300 emails a day.</p>
-        <h2 class="sub-h2">What happened</h2>
-        <p>About 2 qualified meetings a week, including with Vertiv and Delta Electronics.</p>
-        <p>And one lead I sourced at a large electronics manufacturer grew into a contract large enough for Sintel to open a second factory.</p>
+        <h2 class="sub-h2" style="margin-top:0">The buyer types I tested</h2>
+        <ul>
+          <li>Data-center manufacturers and infrastructure</li>
+          <li>Data-center construction and general contractors</li>
+          <li>Data-center design</li>
+          <li>Procurement teams, especially project and data-center procurement</li>
+          <li>Electronics manufacturers</li>
+          <li>Companies outside the US trying to enter the US market</li>
+          <li>RV manufacturers</li>
+        </ul>
         <h2 class="sub-h2">What I took away</h2>
-        <p>The meeting is the unit that matters, not the volume of messages. But you only get the meetings if you test the buyer first. A list built on guessing produces activity; a list built on testing produces meetings.</p>
+        <p>The meeting is the unit that matters, not the volume of messages. Test the buyer first, then scale.</p>
         <p>Working through a buyer, channel, or positioning problem?</p>
         <div class="hero-actions" style="margin-top:28px">
           <a class="primary-link" href="mailto:jayeshmarathe2000jm@gmail.com">Let&rsquo;s talk &nearr;</a>

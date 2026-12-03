@@ -190,6 +190,23 @@
     .case-nav a:hover h3 { color: var(--accent); }
     .role-line { font-size: 12px; color: var(--muted); margin: 0 0 8px; }
     @media (max-width: 680px) { .case-nav { grid-template-columns: 1fr; } }
+    .win-card { background: #ffffff; border: 1px solid var(--line); border-radius: 3px; padding: 28px; }
+    .win-cols { display: grid; grid-template-columns: 280px 1fr 300px; gap: 32px; }
+    .win-label { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 650; margin-bottom: 8px; }
+    .win-left h2 { margin: 0 0 8px; font-size: 24px; font-weight: 560; letter-spacing: -.04em; }
+    .win-industry { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .win-mid p { margin: 0 0 14px; font-size: 15px; line-height: 1.7; color: #414740; }
+    .win-mid p:last-child { margin-bottom: 0; }
+    .win-num { font-size: 44px; font-weight: 600; color: var(--accent); letter-spacing: -.04em; line-height: 1; }
+    .win-num small { font-size: 18px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .win-num-label { margin: 8px 0 12px; font-size: 13px; color: var(--muted); }
+    .win-right p:last-child { margin: 0; font-size: 14px; line-height: 1.7; color: #414740; }
+    .win-setup { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 20px; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    @media (max-width: 680px) {
+      .win-cols { grid-template-columns: 1fr; gap: 20px; }
+      .win-card { padding: 20px; }
+      .win-num { font-size: 36px; }
+    }
 </style>
 </head>
 <body>
@@ -213,22 +230,46 @@
         <div class="eyebrow">Case study &middot; Outbound from zero &middot; Pravaah Consulting</div>
         <h1 class="detail-title" id="case-title">Built from zero, then the channel turned out to be the problem.</h1>
         <p class="intro">HMWS is a medical waste management company. I built its outbound from zero on a new account at Pravaah Consulting: no prior outreach, no list, no motion to copy.</p>
-        <p class="lede" style="margin-top:16px">The motion produced about a meeting a week within the first four months. The bigger learning was about the channel, not the copy.</p>
+        <p class="lede" style="margin-top:16px">About a meeting a week within the first four months. The bigger learning was about the channel, not the copy.</p>
+      </section>
+
+      <section aria-label="HMWS win">
+        <article class="win-card">
+          <div class="win-cols">
+            <div class="win-left">
+              <div class="win-label">Win 02</div>
+              <h2>HMWS</h2>
+              <p class="win-industry">Medical waste management</p>
+            </div>
+            <div class="win-mid">
+              <div class="win-label">What I did</div>
+              <p>Built the outbound motion from zero: LinkedIn and email outreach to healthcare facilities.</p>
+              <div class="win-label">Target audience</div>
+              <p>Healthcare facilities that need medical waste disposal.</p>
+            </div>
+            <div class="win-right">
+              <div class="win-num">1 <small>/ week</small></div>
+              <p class="win-num-label">meetings</p>
+              <p>About 1 meeting a week within the first four months. The deeper read: the buyers were not really reachable on LinkedIn.</p>
+            </div>
+          </div>
+          <div class="win-setup">Setup &mdash; built from zero, no prior outbound to build on</div>
+        </article>
+      </section>
+
+      <section>
+        <div class="proof">
+          <div class="proof-item"><strong>From zero</strong><span>New account, no outbound to build on</span></div>
+          <div class="proof-item"><strong>1 / week</strong><span>Meetings within the first 4 months</span></div>
+          <div class="proof-item"><strong>4 months</strong><span>To diagnose the channel mismatch</span></div>
+        </div>
       </section>
 
       <section class="content-block">
-        <h2 class="sub-h2" style="margin-top:0">The situation</h2>
-        <p>A new account, in a market I had not sold into before. The buyers were healthcare facilities that need medical waste disposal. There was no outbound to build on, so the first job was the motion itself: who to reach, on which channel, with what message.</p>
-        <h2 class="sub-h2">What I did</h2>
-        <p>I built the outbound motion from zero: LinkedIn and email outreach to the facilities that need medical waste disposal, run from a standing start.</p>
-        <h2 class="sub-h2">What happened</h2>
-        <p>About 1 meeting a week within the first four months.</p>
-        <p>But the deeper read after those four months was that the buyers were not really reachable on LinkedIn the way data-center buyers were. The mismatch was audience and channel, not subject lines or follow-up sequences.</p>
-        <h2 class="sub-h2">What I took away</h2>
+        <h2 class="sub-h2" style="margin-top:0">What I took away</h2>
         <p>Before asking, &ldquo;How do we improve this campaign?&rdquo;, ask a more uncomfortable question:</p>
         <p><strong>&ldquo;Are the people we&rsquo;re trying to reach even here?&rdquo;</strong></p>
-        <p>It&rsquo;s easy to keep optimizing copy, adding prospects, or sending more messages because those are the things a team can control. But more activity doesn&rsquo;t fix a mismatch between the audience and the channel.</p>
-        <p>Outbound starts with finding the right buyer in the right place. The message comes after that.</p>
+        <p>More activity doesn&rsquo;t fix a mismatch between the audience and the channel.</p>
         <p>Working through a buyer, channel, or positioning problem?</p>
         <div class="hero-actions" style="margin-top:28px">
           <a class="primary-link" href="mailto:jayeshmarathe2000jm@gmail.com">Let&rsquo;s talk &nearr;</a>
