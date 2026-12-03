@@ -17,8 +17,8 @@
       "source": "/experiments"
     },
     {
-      "destination": "/campaigns.html",
-      "source": "/campaigns"
+      "destination": "/gtm-wins.html",
+      "source": "/gtm-wins"
     }
   ],
   "redirects": [
@@ -56,6 +56,16 @@
       "source": "/bundle-icp-targeting.html",
       "destination": "/playbook-icp-targeting.html",
       "permanent": true
+    },
+    {
+      "destination": "/gtm-wins",
+      "permanent": true,
+      "source": "/campaigns"
+    },
+    {
+      "destination": "/gtm-wins",
+      "permanent": true,
+      "source": "/campaigns.html"
     }
   ]
 }
