@@ -15,6 +15,10 @@
     {
       "destination": "/experiments.html",
       "source": "/experiments"
+    },
+    {
+      "destination": "/campaigns.html",
+      "source": "/campaigns"
     }
   ],
   "redirects": [
