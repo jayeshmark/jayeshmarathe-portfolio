@@ -193,6 +193,25 @@
     .case-nav a:hover h3 { color: var(--accent); }
     .role-line { font-size: 12px; color: var(--muted); margin: 0 0 8px; }
     @media (max-width: 680px) { .case-nav { grid-template-columns: 1fr; } }
+    .win-list { display: flex; flex-direction: column; gap: 24px; padding: 8px 0 24px; }
+    .win-card { background: #ffffff; border: 1px solid var(--line); border-radius: 3px; padding: 28px; }
+    .win-cols { display: grid; grid-template-columns: 280px 1fr 300px; gap: 32px; }
+    .win-label { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 650; margin-bottom: 8px; }
+    .win-left h2 { margin: 0 0 8px; font-size: 24px; font-weight: 560; letter-spacing: -.04em; }
+    .win-industry { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .win-mid p { margin: 0 0 14px; font-size: 15px; line-height: 1.7; color: #414740; }
+    .win-mid p:last-child { margin-bottom: 0; }
+    .win-num { font-size: 44px; font-weight: 600; color: var(--accent); letter-spacing: -.04em; line-height: 1; }
+    .win-num small { font-size: 18px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .win-num-label { margin: 8px 0 12px; font-size: 13px; color: var(--muted); }
+    .win-right p:last-child { margin: 0; font-size: 14px; line-height: 1.7; color: #414740; }
+    .win-setup { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 20px; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .win-case { margin: 16px 0 0; font-size: 13px; }
+    @media (max-width: 680px) {
+      .win-cols { grid-template-columns: 1fr; gap: 20px; }
+      .win-card { padding: 20px; }
+      .win-num { font-size: 36px; }
+    }
 </style>
 </head>
 <body>
@@ -218,46 +237,75 @@
         <p class="lede" style="margin-top:16px">Wins from outbound work I ran for clients. Who I targeted, what I did, and what it produced.</p>
       </section>
 
-      <section id="sintel">
-        <div class="section-head">
-          <div><div class="section-label">Win 01</div><h2 style="margin-top:12px">Sintel.</h2></div>
-          <span class="section-note">Sheet metal and data-center racks</span>
-        </div>
-        <p class="lede" style="margin-top:22px">Outbound for a sheet-metal and data-center rack manufacturer, run from Pravaah.</p>
-        <p><strong>What I did.</strong> Ran LinkedIn and email outreach for Sintel.</p>
-        <p><strong>Target audience.</strong> Teams buying sheet-metal enclosures and data-center racks.</p>
-        <p><strong>What I achieved.</strong> About 2 qualified meetings a week, and a lead I sourced grew into a contract large enough for Sintel to open a second factory.</p>
-        <p><strong>Meetings set up.</strong> About 2 qualified meetings a week.</p>
-        <p><strong>The setup.</strong> LinkedIn, 800 manual connection requests a month at a 20% acceptance rate; email, 300 a day.</p>
-        <p style="margin-top:22px"><a class="text-link" href="case-study-pravaah.html">Read the Pravaah case study &nearr;</a></p>
-      </section>
+      <section class="win-list" aria-label="GTM wins">
+        <article class="win-card" id="sintel">
+          <div class="win-cols">
+            <div class="win-left">
+              <div class="win-label">Win 01</div>
+              <h2>Sintel</h2>
+              <p class="win-industry">Sheet metal and data-center racks</p>
+            </div>
+            <div class="win-mid">
+              <div class="win-label">What I did</div>
+              <p>Ran LinkedIn and email outreach for Sintel.</p>
+              <div class="win-label">Target audience</div>
+              <p>Teams buying sheet-metal enclosures and data-center racks.</p>
+            </div>
+            <div class="win-right">
+              <div class="win-num">2 <small>/ week</small></div>
+              <p class="win-num-label">qualified meetings</p>
+              <p>About 2 qualified meetings a week, including Vertiv and Delta Electronics. A lead I sourced grew into a contract large enough for Sintel to open a second factory.</p>
+            </div>
+          </div>
+          <div class="win-setup">Setup &mdash; LinkedIn 800 requests a month &middot; 20% acceptance &middot; Email 300 a day</div>
+          <p class="win-case"><a class="text-link" href="case-study-pravaah.html">Read the Pravaah case study &nearr;</a></p>
+        </article>
 
-      <section id="hmws">
-        <div class="section-head">
-          <div><div class="section-label">Win 02</div><h2 style="margin-top:12px">HMWS.</h2></div>
-          <span class="section-note">Medical waste management</span>
-        </div>
-        <p class="lede" style="margin-top:22px">Outbound for a medical waste management company, built from zero on a new account.</p>
-        <p><strong>What I did.</strong> Built the outbound motion from zero on a new account.</p>
-        <p><strong>Target audience.</strong> Healthcare facilities that need medical waste disposal.</p>
-        <p><strong>What I achieved.</strong> About 1 meeting a week within the first 4 months.</p>
-        <p><strong>Meetings set up.</strong> About 1 meeting a week.</p>
-        <p><strong>The setup.</strong> Built from zero on a new account. No prior outbound to build on.</p>
-        <p style="margin-top:22px"><a class="text-link" href="case-study-pravaah.html">Read the Pravaah case study &nearr;</a></p>
-      </section>
+        <article class="win-card" id="hmws">
+          <div class="win-cols">
+            <div class="win-left">
+              <div class="win-label">Win 02</div>
+              <h2>HMWS</h2>
+              <p class="win-industry">Medical waste management</p>
+            </div>
+            <div class="win-mid">
+              <div class="win-label">What I did</div>
+              <p>Built the outbound motion from zero on a new account.</p>
+              <div class="win-label">Target audience</div>
+              <p>Healthcare facilities that need medical waste disposal.</p>
+            </div>
+            <div class="win-right">
+              <div class="win-num">1 <small>/ week</small></div>
+              <p class="win-num-label">meetings</p>
+              <p>About 1 meeting a week within the first 4 months.</p>
+            </div>
+          </div>
+          <div class="win-setup">Setup &mdash; built from zero, no prior outbound to build on</div>
+          <p class="win-case"><a class="text-link" href="case-study-pravaah.html">Read the Pravaah case study &nearr;</a></p>
+        </article>
 
-      <section id="gritbyte">
-        <div class="section-head">
-          <div><div class="section-label">Win 03</div><h2 style="margin-top:12px">Gritbyte Labs.</h2></div>
-          <span class="section-note">Conversational AI</span>
-        </div>
-        <p class="lede" style="margin-top:22px">0-to-1 go-to-market for a conversational AI product.</p>
-        <p><strong>What I did.</strong> Designed and executed the 0-to-1 go-to-market for a conversational AI product from scratch, and managed the founder&rsquo;s pre- and post-event outreach across 3 LinkedIn accounts tied to conference appearances.</p>
-        <p><strong>Target audience.</strong> Prospects from the founder&rsquo;s conference appearances.</p>
-        <p><strong>What I achieved.</strong> 2 to 3 meetings a month, and objections and demo feedback from outbound conversations fed directly into product iteration.</p>
-        <p><strong>Meetings set up.</strong> 2 to 3 meetings a month.</p>
-        <p><strong>The setup.</strong> About 300 emails a day; 3 LinkedIn accounts for event outreach.</p>
-        <p style="margin-top:22px"><a class="text-link" href="case-study-gritbyte.html">Read the Gritbyte case study &nearr;</a></p>
+        <article class="win-card" id="gritbyte">
+          <div class="win-cols">
+            <div class="win-left">
+              <div class="win-label">Win 03</div>
+              <h2>Gritbyte Labs</h2>
+              <p class="win-industry">Conversational AI</p>
+            </div>
+            <div class="win-mid">
+              <div class="win-label">What I did</div>
+              <p>Designed and executed the 0-to-1 go-to-market for a conversational AI product from scratch, and managed the founder&rsquo;s pre- and post-event outreach across 3 LinkedIn accounts tied to conference appearances.</p>
+              <div class="win-label">Target audience</div>
+              <p>Prospects from the founder&rsquo;s conference appearances.</p>
+            </div>
+            <div class="win-right">
+              <div class="win-num">2&ndash;3 <small>/ month</small></div>
+              <p class="win-num-label">meetings</p>
+              <p>2 to 3 meetings a month, and objections and demo feedback from outbound conversations fed directly into product iteration.</p>
+            </div>
+          </div>
+          <div class="win-setup">Setup &mdash; Email about 300 a day &middot; LinkedIn 3 accounts for event outreach</div>
+          <p class="win-case"><a class="text-link" href="case-study-gritbyte.html">Read the Gritbyte case study &nearr;</a></p>
+        </article>
       </section>
 
       <section class="contact" id="contact">
