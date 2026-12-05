@@ -214,6 +214,22 @@
     .playbook ul { font-size: 15px; line-height: 1.8; color: #414740; padding-left: 22px; max-width: 640px; }
     .playbook li { margin-bottom: 6px; }
     .playbook li strong { color: var(--ink); }
+    .icp { margin-top: 8px; }
+    .icp details { border-top: 1px solid var(--line); padding: 16px 0; }
+    .icp details:last-child { border-bottom: 1px solid var(--line); }
+    .icp summary { cursor: pointer; font-size: 17px; font-weight: 560; letter-spacing: -.035em; list-style: none; }
+    .icp summary::-webkit-details-marker { display: none; }
+    .icp summary::after { content: " +"; color: var(--muted); font-weight: 400; }
+    .icp details[open] summary::after { content: " \2212"; }
+    .icp details p, .icp details ul { margin: 10px 0 0; }
+    .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 22px 0 6px; }
+    .shot-pair figure { margin: 0; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #fff; }
+    .shot-pair img { display: block; width: 100%; height: auto; }
+    .shot-pair figcaption { padding: 12px 14px; font-size: 12px; color: var(--muted); line-height: 1.6; border-top: 1px solid var(--line); }
+    .stack-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; max-width: 640px; }
+    .stack-table td { padding: 9px 0; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.6; color: #414740; }
+    .stack-table td:first-child { color: var(--muted); width: 170px; }
+    @media (max-width: 680px) { .shot-pair { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -252,15 +268,15 @@
               <div class="win-label">What I did</div>
               <p>US market and ICP research, target-account lists, LinkedIn and email outreach on the owner&rsquo;s profile, plus brand content.</p>
               <div class="win-label">Target audience</div>
-              <p>Seven buyer types tested, from data-center builders to procurement teams.</p>
+              <p>Six industries mapped and tested, from data-center builders to RV makers.</p>
             </div>
             <div class="win-right">
               <div class="win-num">2 <small>/ week</small></div>
               <p class="win-num-label">qualified meetings</p>
-              <p>About 2 qualified meetings a week, including with Jabil, Vertiv, and Delta Electronics. One lead I sourced from Jabil grew into a contract large enough for Sintel to open a second factory.</p>
+              <p>About 2 qualified meetings a week, including with Jabil, Vertiv, and Delta Electronics. Jabil took multiple meetings. One lead I sourced from Jabil grew into a contract large enough for Sintel to open a second factory.</p>
             </div>
           </div>
-          <div class="win-setup">Setup &mdash; LinkedIn 800 requests a month &middot; 20% acceptance &middot; Email 300 a day</div>
+          <div class="win-setup">Setup &mdash; LinkedIn 800 requests a month &middot; 20% acceptance &middot; Email 300 a day &middot; 10 inboxes on a dedicated domain</div>
         </article>
       </section>
 
@@ -272,6 +288,8 @@
           <div class="proof-item"><strong>300 / day</strong><span>Emails</span></div>
           <div class="proof-item"><strong>2 / week</strong><span>Qualified meetings</span></div>
           <div class="proof-item"><strong>Jabil, Vertiv, Delta</strong><span>Meetings won</span></div>
+          <div class="proof-item"><strong>163 &rarr; 1,355</strong><span>Owner&rsquo;s LinkedIn connections, Oct 2025 to Jun 2026</span></div>
+          <div class="proof-item"><strong>~50-60%</strong><span>Email reply rate, once 93%</span></div>
         </div>
       </section>
 
@@ -280,18 +298,36 @@
         <p>Sintel makes sheet-metal enclosures for data centers: racks, server cabinets, electrical and telecom enclosures. It is a contract manufacturer, building to other companies&rsquo; specs. The question was who actually buys from a company like that, so the work started with the buyer, not the message.</p>
         <h3>How the list was built</h3>
         <ul>
-          <li><strong>US market research first.</strong> Mapped the data-center enclosure market and who buys in it before writing a single message.</li>
-          <li><strong>Seven buyer types tested.</strong> Data-center manufacturers and infrastructure, data-center construction and general contractors, data-center design, procurement teams, electronics manufacturers, companies outside the US trying to enter the US market, and RV manufacturers.</li>
-          <li><strong>Target-account lists.</strong> Built named lists per buyer type, then worked them one by one.</li>
-          <li><strong>Manual research, not bulk data.</strong> Every prospect checked on LinkedIn before outreach, on the owner&rsquo;s own profile.</li>
+          <li><strong>Research first, then a list per industry.</strong> I mapped each industry, built a named company list for it, and showed it to Mike, the owner.</li>
+          <li><strong>Mike said yes or no.</strong> He knew the industry, the past customers, and what Sintel had built for them. Only his yes list went forward.</li>
+          <li><strong>Apollo similar companies.</strong> For every approved company, I found lookalikes through Apollo&rsquo;s similar companies feature and added them to the list.</li>
+          <li><strong>Apollo filters for the titles.</strong> The list went into Apollo, filtered to the target titles, and their emails came out.</li>
         </ul>
-        <h3>What I looked for</h3>
-        <ul>
-          <li>Companies building or expanding data-center capacity</li>
-          <li>Procurement teams, especially project and data-center procurement</li>
-          <li>Electronics manufacturers buying enclosures at volume</li>
-          <li>Companies outside the US trying to enter the US market</li>
-        </ul>
+        <h3>Lead scoring: red, blue, green</h3>
+        <p>Mike scored the list by color. Red first, then blue, then green. The owner&rsquo;s judgment ranked the list, not a formula.</p>
+        <h3>The industries, one by one</h3>
+        <div class="icp">
+          <details open>
+            <summary>Data centers and power electronics</summary>
+            <p>The industry that got the effort, because its buyers answered on LinkedIn and email. Inside it I tested the whole buying chain: data-center manufacturers and infrastructure, data-center construction and general contractors, data-center design, and procurement teams. The hyperscalers, Google, Oracle, Microsoft, outsource the build, so I found who owned each project, like a Meta data center in Texas, and reached out to them.</p>
+            <ul>
+              <li><strong>Who I targeted:</strong> procurement people, especially project and data-center procurement. I started with factory managers, then learned procurement was the buyer, and targeted only procurement after that.</li>
+              <li><strong>Also targeted:</strong> the small parts companies supplying Vertiv, Jabil, and Enconnex.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>RV manufacturers</summary>
+            <p>Recreational vehicle makers, another enclosure buyer.</p>
+            <ul>
+              <li><strong>Who I targeted:</strong> buyers.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Electronics manufacturers</summary>
+            <p>Electronics makers buying enclosures at volume, including Jabil. This is where the Jabil meetings came from.</p>
+          </details>
+        </div>
+        <p>Four more industries were mapped in the targeting plan: renewable energy, defense and aerospace, construction and heavy-equipment OEMs, and mining and agriculture OEMs.</p>
         <h3>Testing before scaling</h3>
         <ul>
           <li>Each buyer type was tested for meetings before any of them got volume</li>
@@ -303,24 +339,47 @@
         <p><strong>Philosophy: research first, volume second.</strong> A list built on guessing produces activity. A list built on testing produces meetings.</p>
         <h3>Channels in play</h3>
         <ul>
-          <li><strong>LinkedIn:</strong> manual connection requests on the owner&rsquo;s profile, 800 a month at a 20% acceptance rate. Personal, one by one, no automation.</li>
-          <li><strong>Email:</strong> 300 a day, personalized to the buyer type and the account, not a generic blast.</li>
+          <li><strong>Email: 1 original plus 3 follow-ups.</strong> 300 a day, personalized to the account, real personalization beyond the name and company. Not a generic blast.</li>
+          <li><strong>LinkedIn: 2 messages only.</strong> One connection message, then one normal message. That is it, because the owner&rsquo;s reputation was on the line. A third message went out only twice in eight months. Anyone who replied got rigorous follow-up.</li>
           <li><strong>No cold calling.</strong> Email and LinkedIn are the channels. The outreach was built to win meetings without the phone.</li>
         </ul>
+        <h3>Tech stack and deliverability</h3>
+        <table class="stack-table">
+          <tr><td>Domain</td><td>Dedicated domain sinteltech.com, redirecting to Sintel&rsquo;s own website</td></tr>
+          <tr><td>Inboxes</td><td>10 inboxes, 30 emails a day each, warmed up for 3 weeks in Instantly</td></tr>
+          <tr><td>Lists and emails</td><td>Apollo, for the company lists and finding emails</td></tr>
+          <tr><td>LinkedIn</td><td>Sales Navigator, on the owner&rsquo;s profile</td></tr>
+          <tr><td>Volume</td><td>300 emails a day, 800 LinkedIn requests a month at 20% acceptance</td></tr>
+        </table>
         <h3>Brand content support</h3>
         <p>Alongside the outreach, I supported Sintel&rsquo;s brand content, so the company a prospect looked up after a message matched the company in the message.</p>
         <h2 class="sub-h2">What it produced</h2>
         <ul>
           <li><strong>About 2 qualified meetings a week,</strong> including with Jabil, Vertiv, and Delta Electronics</li>
+          <li><strong>Jabil took multiple meetings.</strong> My job was setting up the meetings, and Jabil kept taking them.</li>
           <li><strong>One lead I sourced from Jabil</strong> grew into a contract large enough for Sintel to open a second factory</li>
+          <li><strong>Email reply rates around 50-60%,</strong> once reaching 93%</li>
+          <li><strong>The owner&rsquo;s LinkedIn grew from 163 to 1,355 connections</strong> over the eight months, on the profile I ran the outreach from</li>
           <li><strong>Eight months of a working motion,</strong> run remotely from India</li>
         </ul>
+        <div class="shot-pair">
+          <figure>
+            <img src="sintel-linkedin-163.png" alt="Mike&rsquo;s LinkedIn network page showing 163 connections on 5 October 2025" />
+            <figcaption>5 October 2025, near the start: 163 connections on the owner&rsquo;s LinkedIn.</figcaption>
+          </figure>
+          <figure>
+            <img src="sintel-linkedin-1355.png" alt="Mike&rsquo;s LinkedIn network page showing 1,355 connections on 30 June 2026" />
+            <figcaption>30 June 2026, at the end: 1,355 connections.</figcaption>
+          </figure>
+        </div>
         <h3>What made it work</h3>
         <ul>
           <li><strong>1. Test before you scale.</strong> Seven buyer types tested, volume only behind the ones that took meetings.</li>
           <li><strong>2. Manual over bulk.</strong> Handwritten, researched outreach beat a generic high-volume blast.</li>
           <li><strong>3. The owner&rsquo;s profile, not a burner account.</strong> Outreach ran on the owner&rsquo;s LinkedIn, so replies landed with the company, not a stranger.</li>
           <li><strong>4. Meetings are the unit.</strong> The motion was judged on qualified meetings, not messages sent.</li>
+          <li><strong>5. The owner scored the list.</strong> Mike rated companies red, blue, green. Red first, then blue, then green.</li>
+          <li><strong>6. Two LinkedIn messages, not twenty.</strong> His reputation was on the line, so restraint was the strategy.</li>
         </ul>
         <p>Working through a buyer, channel, or positioning problem?</p>
         <div class="hero-actions" style="margin-top:28px">
