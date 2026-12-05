@@ -208,6 +208,12 @@
       .win-num { font-size: 36px; }
     }
     .quote { border-left: 3px solid var(--accent); padding: 6px 0 6px 22px; margin: 34px 0; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.5; font-weight: 500; letter-spacing: -.03em; color: var(--ink); max-width: 640px; }
+    .msg-card { border: 1px solid var(--line); border-radius: 3px; background: #fff; margin: 18px 0; overflow: hidden; max-width: 640px; }
+    .msg-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+    .msg-copy { font: inherit; font-size: 12px; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 3px; padding: 5px 10px; cursor: pointer; }
+    .msg-copy:hover { border-color: var(--accent); }
+    .msg-body { margin: 0; padding: 16px; font-size: 14px; line-height: 1.75; }
+    .msg-body .var { color: var(--accent); font-weight: 600; }
     .playbook h3 { font-size: 17px; margin: 30px 0 8px; font-weight: 560; letter-spacing: -.035em; }
     .playbook h3:first-child { margin-top: 0; }
     .playbook p { font-size: 15px; line-height: 1.85; color: #414740; max-width: 640px; }
@@ -361,14 +367,24 @@
         <h3>Channels in play</h3>
         <ul>
           <li><strong>Email: 1 original plus 3 follow-ups.</strong> 300 a day, personalized to the account, real personalization beyond the name and company. Not a generic blast.</li>
-          <li><strong>LinkedIn: 2 messages only.</strong> One connection message, then one normal message. That is it, because the owner&rsquo;s reputation was on the line. A third message went out only twice in eight months. Anyone who replied got rigorous follow-up.</li>
+          <li><strong>LinkedIn: the connection message, then the question, then the pitch.</strong> That is it, because the owner&rsquo;s reputation was on the line. Anything beyond the pitch went out only twice in eight months. Anyone who replied got rigorous follow-up.</li>
           <li><strong>No cold calling.</strong> Email and LinkedIn are the channels. The outreach was built to win meetings without the phone.</li>
         </ul>
-        <p>LinkedIn message:</p>
-        <p><em>&ldquo;When it comes to the metal fabrications or precision assemblies used in your products, are those built in house at [company] or sourced from external suppliers?&rdquo;</em></p>
-        <p>Follow-up, with the Sintel Overview deck. The one below went out in January, so it opens with a New Year greeting:</p>
-        <p><em>&ldquo;Good morning [Name] and Happy New Year. I hope you&rsquo;re off to a great start. Just wanted to share a quick overview of Sintel for reference. We&rsquo;re fully vertical, including powder/paint, and handle large fabrications up to 25 ft+ and 10,000 lbs+. The examples shown are just a snapshot of our work. We support a wide range of sheet metal and weldment applications beyond what&rsquo;s shown. Attaching it here. Hope all&rsquo;s well and we&rsquo;ll keep in touch.&rdquo;</em></p>
-        <p>A second wording of the connection message asked the same question about weldments instead of precision assemblies. A warm answer usually moved the conversation to email or a call right away. Other follow-ups mentioned the 53&rsquo; x 14&rsquo; x 14&rsquo; powder-coat line.</p>
+        <p>The messages, word for word. Copy any of them with the button.</p>
+        <div class="msg-card">
+          <div class="msg-head"><span>Message 1 — Connection message</span><button type="button" class="msg-copy" data-copy="msg-1">Copy</button></div>
+          <p class="msg-body" id="msg-1">Hello <span class="var">{{firstName}}</span>, I&rsquo;m Mike, owner of Sintel Inc.</p>
+        </div>
+        <div class="msg-card">
+          <div class="msg-head"><span>Message 2 — The question</span><button type="button" class="msg-copy" data-copy="msg-2">Copy</button></div>
+          <p class="msg-body" id="msg-2">When it comes to the metal fabrications or precision assemblies used in your products, are those built in house at <span class="var">{{company}}</span> or sourced from external suppliers?</p>
+        </div>
+        <p>The replies fell into two kinds: we make it in house, or we use external suppliers. The real replies are screenshotted below, under What it produced.</p>
+        <div class="msg-card">
+          <div class="msg-head"><span>Message 3 — The pitch, when they use external suppliers</span><button type="button" class="msg-copy" data-copy="msg-3">Copy</button></div>
+          <p class="msg-body" id="msg-3">Good morning <span class="var">{{firstName}}</span> and Happy New Year. I hope you&rsquo;re off to a great start. Just wanted to share a quick overview of Sintel for reference. We&rsquo;re fully vertical, including powder/paint, and handle large fabrications up to 25 ft+ and 10,000 lbs+. The examples shown are just a snapshot of our work. We support a wide range of sheet metal and weldment applications beyond what&rsquo;s shown. Attaching it here. Hope all&rsquo;s well and we&rsquo;ll keep in touch.</p>
+        </div>
+        <p>The pitch went out with the Sintel Overview deck, in January, so it opens with a New Year greeting. A second wording of the question asked the same thing about weldments instead of precision assemblies. Other follow-ups mentioned the 53&rsquo; x 14&rsquo; x 14&rsquo; powder-coat line.</p>
         <h3>Tech stack and deliverability</h3>
         <table class="stack-table">
           <tr><td>Domain</td><td>Dedicated domain sinteltech.com, redirecting to Sintel&rsquo;s own website</td></tr>
@@ -447,5 +463,17 @@
   </main>
 
   <footer class="wrap"><span>© 2026 Jayesh Marathe</span><a href="/">Back to home ↑</a></footer>
+  <script>
+    document.querySelectorAll('.msg-copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var el = document.getElementById(btn.getAttribute('data-copy'));
+        if (!el) return;
+        navigator.clipboard.writeText(el.innerText).then(function () {
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 2000);
+        });
+      });
+    });
+  </script>
 </body>
 </html>
