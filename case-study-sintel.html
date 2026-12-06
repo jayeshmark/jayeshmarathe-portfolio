@@ -222,14 +222,24 @@
     .playbook ul { font-size: 15px; line-height: 1.8; color: #414740; padding-left: 22px; max-width: 640px; }
     .playbook li { margin-bottom: 6px; }
     .playbook li strong { color: var(--ink); }
-    .icp { margin-top: 8px; }
+    .icp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 24px; margin-top: 8px; border-bottom: 1px solid var(--line); }
     .icp details { border-top: 1px solid var(--line); padding: 12px 0; }
-    .icp details:last-child { border-bottom: 1px solid var(--line); }
     .icp summary { cursor: pointer; font-size: 17px; font-weight: 560; letter-spacing: -.035em; list-style: none; }
     .icp summary::-webkit-details-marker { display: none; }
     .icp summary::after { content: " +"; color: var(--muted); font-weight: 400; }
     .icp details[open] summary::after { content: " \2212"; }
-    .icp details p, .icp details ul { margin: 10px 0 0; }
+    .icp details p, .icp details ul { margin: 10px 0 0; font-size: 14px; }
+    .playbook ul.chan-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; list-style: none; padding: 0; margin: 18px 0 0; max-width: none; }
+    .playbook ul.chan-grid li { border: 1px solid var(--line); border-radius: 3px; background: #fff; padding: 14px; font-size: 13px; line-height: 1.6; margin-bottom: 0; }
+    .playbook ul.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; list-style: none; padding: 0; margin: 18px 0 0; max-width: none; counter-reset: step; }
+    .playbook ul.steps li { border-top: 2px solid var(--accent); padding-top: 10px; font-size: 13px; line-height: 1.6; margin-bottom: 0; counter-increment: step; }
+    .playbook ul.steps li::before { content: counter(step); display: block; font-size: 12px; font-weight: 600; color: var(--accent); margin-bottom: 4px; }
+    .msg-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 18px 0; }
+    .msg-duo .msg-card { margin: 0; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 2px; vertical-align: -1px; }
+    .dot-red { background: #c0392b; }
+    .dot-blue { background: #2471a3; }
+    .dot-green { background: #1e8449; }
     .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 22px 0 6px; max-width: 640px; }
     .shot-pair figure { margin: 0; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #fff; }
     .shot-pair img { display: block; width: 100%; height: auto; }
@@ -237,7 +247,7 @@
     .stack-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; max-width: 640px; }
     .stack-table td { padding: 9px 0; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.6; color: #414740; }
     .stack-table td:first-child { color: var(--muted); width: 170px; }
-    @media (max-width: 680px) { .shot-pair { grid-template-columns: 1fr; } .two-col { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .shot-pair { grid-template-columns: 1fr; } .two-col { grid-template-columns: 1fr; } .icp { grid-template-columns: 1fr; } .playbook ul.chan-grid { grid-template-columns: 1fr; } .playbook ul.steps { grid-template-columns: 1fr; } .msg-duo { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -306,14 +316,14 @@
         <h2 class="sub-h2" style="margin-top:0">Finding the buyers</h2>
         <p>Sintel makes sheet-metal enclosures for data centers: racks, server cabinets, electrical and telecom enclosures. It is a contract manufacturer, building to other companies&rsquo; specs. The question was who actually buys from a company like that, so the work started with the buyer, not the message.</p>
         <h3>How the list was built</h3>
-        <ul>
+        <ul class="steps">
           <li><strong>Research first, then a list per industry.</strong> I mapped each industry, built a named company list for it, and showed it to Mike, the owner.</li>
           <li><strong>Mike said yes or no.</strong> He knew the industry, the past customers, and what Sintel had built for them. Only his yes list went forward.</li>
           <li><strong>Apollo similar companies.</strong> For every approved company, I found lookalikes through Apollo&rsquo;s similar companies feature and added them to the list.</li>
           <li><strong>Apollo filters for the titles.</strong> The list went into Apollo, filtered to the target titles, and their emails came out.</li>
         </ul>
         <h3>Lead scoring: red, blue, green</h3>
-        <p>Mike scored the list by color. Red first, then blue, then green. The owner&rsquo;s judgment ranked the list, not a formula.</p>
+        <p>Mike scored the list by color. <span class="dot dot-red"></span> Red first, then <span class="dot dot-blue"></span> blue, then <span class="dot dot-green"></span> green. The owner&rsquo;s judgment ranked the list, not a formula.</p>
         <h3>The industries, one by one</h3>
         <p>Each industry got a fit rating. 100% means Sintel&rsquo;s product is core to what they buy. 60% means Sintel can do some parts of it. 30% means test, early exploration.</p>
         <div class="icp">
@@ -368,20 +378,21 @@
         <h2 class="sub-h2">Outreach strategy</h2>
         <p><strong>Philosophy: research first, volume second.</strong> A list built on guessing produces activity. A list built on testing produces meetings.</p>
         <h3>Channels in play</h3>
-        <ul>
+        <ul class="chan-grid">
           <li><strong>Email: 1 original plus 3 follow-ups.</strong> 300 a day, personalized to the account, real personalization beyond the name and company. Not a generic blast.</li>
           <li><strong>LinkedIn: the connection request, then the question.</strong> That is it, because the owner&rsquo;s reputation was on the line. Anyone who replied got rigorous follow-up.</li>
           <li><strong>No cold calling.</strong> Email and LinkedIn are the channels. The outreach was built to win meetings without the phone.</li>
         </ul>
-        <p>The messages, word for word. Copy any of them with the button.</p>
+        <p>The messages, word for word. Copy any of them with the button. After they accepted, the first message asked the question. Always start with the question, a curiosity kind of thing.</p>
+        <div class="msg-duo">
         <div class="msg-card">
           <div class="msg-head"><span>Message 1 — Connection request</span><button type="button" class="msg-copy" data-copy="msg-1">Copy</button></div>
           <p class="msg-body" id="msg-1">Hello <span class="var">{{firstName}}</span>,<br>I am Mike, Owner of Sintel Inc, a metal manufacturing company. Thought I&rsquo;d reach out and connect.</p>
         </div>
-        <p>After they accepted, the first message asked the question. Always start with the question, a curiosity kind of thing.</p>
         <div class="msg-card">
           <div class="msg-head"><span>Message 2 — The question</span><button type="button" class="msg-copy" data-copy="msg-2">Copy</button></div>
           <p class="msg-body" id="msg-2">Good Morning <span class="var">{{firstName}}</span>, thank you for accepting the request.<br><br>I wanted to reach out with a quick question. I think you may be the right person to ask.<br><br>When it comes to metal fabrications or weldments, does your team typically handle this fully in house or do you outsource to external manufacturers as well?</p>
+        </div>
         </div>
         <p>The replies fell into two kinds: we do external sourcing, or we do it in house. The real replies are screenshotted below, under What it produced.</p>
         <p>A second wording of the question asked the same thing about precision assemblies instead of weldments. Other follow-ups mentioned the 53&rsquo; x 14&rsquo; x 14&rsquo; powder-coat line.</p>
