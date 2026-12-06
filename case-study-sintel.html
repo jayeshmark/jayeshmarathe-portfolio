@@ -59,7 +59,7 @@
     .proof-item { display: flex; flex-direction: column; gap: 5px; }
     .proof strong { font-size: 19px; font-weight: 550; letter-spacing: -.045em; }
     .proof span { color: var(--muted); font-size: 11px; line-height: 1.5; }
-    section { padding: 64px 0; }
+    section { padding: 40px 0; }
     .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; margin-bottom: 30px; }
     .section-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
     h2 { font-size: clamp(28px, 4vw, 42px); font-weight: 500; letter-spacing: -.06em; margin: 0; }
@@ -104,7 +104,7 @@
       .proof { gap: 13px; }
       .proof strong { font-size: 16px; }
       .proof span { font-size: 10px; }
-      section { padding: 52px 0; }
+      section { padding: 36px 0; }
       .section-head { align-items: start; flex-direction: column; gap: 9px; }
       .section-head.keep-inline { flex-direction: row; align-items: flex-end; gap: 14px; }
       .section-head.keep-inline .section-note { text-align: right; }
@@ -123,7 +123,7 @@
     .lede { max-width: 640px; margin: 0; font-size: clamp(16px, 1.8vw, 19px); line-height: 1.7; color: #414740; letter-spacing: -.02em; }
     .small { font-size: 12px; color: var(--muted); line-height: 1.6; }
     .detail-title { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.08; }
-    .sub-h2 { font-size: clamp(22px, 3vw, 28px); margin: 44px 0 12px; }
+    .sub-h2 { font-size: clamp(22px, 3vw, 28px); margin: 28px 0 10px; }
     .content-block p { font-size: 15px; line-height: 1.85; color: #414740; max-width: 640px; }
     .content-block ul { font-size: 15px; line-height: 1.8; color: #414740; padding-left: 22px; max-width: 640px; }
     .content-block li { margin-bottom: 6px; }
@@ -156,6 +156,8 @@
     .sticky-buy-inner span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 640px; }
     .play-list { margin: 18px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.8; color: #414740; }
     .play-list li { margin-bottom: 6px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 28px; padding-left: 22px; }
+    .two-col li { margin-bottom: 6px; }
     .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
     .card { border: 1px solid var(--line); border-radius: 3px; padding: 24px; }
     .card h3 { margin: 0 0 8px; font-size: 19px; font-weight: 560; letter-spacing: -.04em; }
@@ -207,35 +209,35 @@
       .win-card { padding: 20px; }
       .win-num { font-size: 36px; }
     }
-    .quote { border-left: 3px solid var(--accent); padding: 6px 0 6px 22px; margin: 34px 0; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.5; font-weight: 500; letter-spacing: -.03em; color: var(--ink); max-width: 640px; }
+    .quote { border-left: 3px solid var(--accent); padding: 6px 0 6px 22px; margin: 22px 0; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.5; font-weight: 500; letter-spacing: -.03em; color: var(--ink); max-width: 640px; }
     .msg-card { border: 1px solid var(--line); border-radius: 3px; background: #fff; margin: 18px 0; overflow: hidden; max-width: 640px; }
     .msg-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
     .msg-copy { font: inherit; font-size: 12px; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 3px; padding: 5px 10px; cursor: pointer; }
     .msg-copy:hover { border-color: var(--accent); }
     .msg-body { margin: 0; padding: 16px; font-size: 14px; line-height: 1.75; }
     .msg-body .var { color: var(--accent); font-weight: 600; }
-    .playbook h3 { font-size: 17px; margin: 30px 0 8px; font-weight: 560; letter-spacing: -.035em; }
+    .playbook h3 { font-size: 17px; margin: 20px 0 6px; font-weight: 560; letter-spacing: -.035em; }
     .playbook h3:first-child { margin-top: 0; }
     .playbook p { font-size: 15px; line-height: 1.85; color: #414740; max-width: 640px; }
     .playbook ul { font-size: 15px; line-height: 1.8; color: #414740; padding-left: 22px; max-width: 640px; }
     .playbook li { margin-bottom: 6px; }
     .playbook li strong { color: var(--ink); }
     .icp { margin-top: 8px; }
-    .icp details { border-top: 1px solid var(--line); padding: 16px 0; }
+    .icp details { border-top: 1px solid var(--line); padding: 12px 0; }
     .icp details:last-child { border-bottom: 1px solid var(--line); }
     .icp summary { cursor: pointer; font-size: 17px; font-weight: 560; letter-spacing: -.035em; list-style: none; }
     .icp summary::-webkit-details-marker { display: none; }
     .icp summary::after { content: " +"; color: var(--muted); font-weight: 400; }
     .icp details[open] summary::after { content: " \2212"; }
     .icp details p, .icp details ul { margin: 10px 0 0; }
-    .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 22px 0 6px; }
+    .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 22px 0 6px; max-width: 640px; }
     .shot-pair figure { margin: 0; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #fff; }
     .shot-pair img { display: block; width: 100%; height: auto; }
     .shot-pair figcaption { padding: 12px 14px; font-size: 12px; color: var(--muted); line-height: 1.6; border-top: 1px solid var(--line); }
     .stack-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; max-width: 640px; }
     .stack-table td { padding: 9px 0; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.6; color: #414740; }
     .stack-table td:first-child { color: var(--muted); width: 170px; }
-    @media (max-width: 680px) { .shot-pair { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .shot-pair { grid-template-columns: 1fr; } .two-col { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -282,7 +284,7 @@
               <p>About 2 qualified meetings a week, including with Jabil, Vertiv, and Delta Electronics. Jabil took multiple meetings. One lead I sourced from Jabil grew into a contract large enough for Sintel to open a second factory.</p>
             </div>
           </div>
-          <div class="win-setup">Setup &mdash; LinkedIn 800 requests a month (200 a week) &middot; 20% acceptance &middot; Email 300 a day &middot; 10 inboxes on a dedicated domain</div>
+          <div class="win-setup">Setup &mdash; LinkedIn 800 requests a month (200 a week) &middot; 30% acceptance &middot; Email 300 a day &middot; 10 inboxes on a dedicated domain</div>
         </article>
       </section>
 
@@ -290,12 +292,13 @@
         <div class="proof">
           <div class="proof-item"><strong>8 months</strong><span>Remote from India, Sep 2025 to Jun 2026</span></div>
           <div class="proof-item"><strong>6 industries</strong><span>Tested before the outreach scaled</span></div>
-          <div class="proof-item"><strong>800 / month</strong><span>LinkedIn requests, 200 a week, 20% acceptance</span></div>
+          <div class="proof-item"><strong>800 / month</strong><span>LinkedIn requests, 200 a week, 30% acceptance</span></div>
           <div class="proof-item"><strong>300 / day</strong><span>Emails</span></div>
           <div class="proof-item"><strong>2 / week</strong><span>Qualified meetings</span></div>
           <div class="proof-item"><strong>Jabil, Vertiv, Delta</strong><span>Meetings won</span></div>
           <div class="proof-item"><strong>163 &rarr; 1,355</strong><span>Owner&rsquo;s LinkedIn connections, Oct 2025 to Jun 2026</span></div>
-          <div class="proof-item"><strong>~50-60%</strong><span>Email reply rate, once 93%</span></div>
+          <div class="proof-item"><strong>~50-60%</strong><span>Email open rate, once 93%</span></div>
+          <div class="proof-item"><strong>10%</strong><span>LinkedIn reply rate</span></div>
         </div>
       </section>
 
@@ -314,7 +317,7 @@
         <h3>The industries, one by one</h3>
         <p>Each industry got a fit rating. 100% means Sintel&rsquo;s product is core to what they buy. 60% means Sintel can do some parts of it. 30% means test, early exploration.</p>
         <div class="icp">
-          <details open>
+          <details>
             <summary>Data centers &mdash; 100% fit</summary>
             <p>The industry that got the effort, because its buyers answered on LinkedIn and email. Three types inside it: hardware OEMs, cooling makers, and construction companies and general contractors.</p>
             <ul>
@@ -388,16 +391,17 @@
           <tr><td>Inboxes</td><td>10 inboxes, 30 emails a day each, warmed up for 3 weeks in Instantly</td></tr>
           <tr><td>Lists and emails</td><td>Apollo, for the company lists and finding emails</td></tr>
           <tr><td>LinkedIn</td><td>Sales Navigator, on the owner&rsquo;s profile</td></tr>
-          <tr><td>Volume</td><td>300 emails a day, 800 LinkedIn requests a month (200 a week) at 20% acceptance</td></tr>
+          <tr><td>Volume</td><td>300 emails a day, 800 LinkedIn requests a month (200 a week) at 30% acceptance</td></tr>
         </table>
         <h3>Brand content support</h3>
         <p>Alongside the outreach, I supported Sintel&rsquo;s brand content, so the company a prospect looked up after a message matched the company in the message.</p>
         <h2 class="sub-h2">What it produced</h2>
-        <ul>
+        <ul class="two-col">
           <li><strong>About 2 qualified meetings a week,</strong> including with Jabil, Vertiv, and Delta Electronics</li>
           <li><strong>Jabil took multiple meetings.</strong> My job was setting up the meetings, and Jabil kept taking them.</li>
           <li><strong>One lead I sourced from Jabil</strong> grew into a contract large enough for Sintel to open a second factory</li>
-          <li><strong>Email reply rates around 50-60%,</strong> once reaching 93%</li>
+          <li><strong>Email open rates around 50-60%,</strong> once reaching 93%, reply rate around 5%</li>
+          <li><strong>LinkedIn: 30% of requests accepted, 10% replied.</strong></li>
           <li><strong>The owner&rsquo;s LinkedIn grew from 163 to 1,355 connections</strong> over the eight months, on the profile I ran the outreach from</li>
           <li><strong>Eight months of a working motion,</strong> run remotely from India</li>
         </ul>
@@ -429,7 +433,7 @@
           </figure>
         </div>
         <h3>What made it work</h3>
-        <ul>
+        <ul class="two-col">
           <li><strong>1. Test before you scale.</strong> Six industries tested, volume only behind the ones that took meetings.</li>
           <li><strong>2. Manual over bulk.</strong> Handwritten, researched outreach beat a generic high-volume blast.</li>
           <li><strong>3. The owner&rsquo;s profile, not a burner account.</strong> Outreach ran on the owner&rsquo;s LinkedIn, so replies landed with the company, not a stranger.</li>
